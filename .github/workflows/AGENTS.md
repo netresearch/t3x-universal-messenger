@@ -58,7 +58,7 @@ No local composite actions, no repo-level PR template (the org-level template fr
 ```yaml
 jobs:
   ci:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/ci.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/ci.yml@main
     permissions:
       contents: read
     with:
