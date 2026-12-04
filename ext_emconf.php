@@ -3,7 +3,7 @@
 /**
  * This file is part of the package netresearch/universal-messenger.
  *
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  * SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
  *
  * For the full copyright and license information, please read the
@@ -15,8 +15,8 @@ $EM_CONF['universal_messenger'] = [
     'description'    => 'Backend module to send newsletters with the Universal Messenger API.',
     'category'       => 'module',
     'author'         => 'Rico Sonntag',
-    'author_email'   => 'rico.sonntag@netresearch.de',
-    'author_company' => 'Netresearch DTT GmbH',
+    'author_email'   => 'rico.sonntag@lufox.de',
+    'author_company' => 'Lufox Digital GmbH',
     'state'          => 'stable',
     'version'        => '3.1.0',
     'constraints'    => [

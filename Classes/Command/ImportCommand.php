@@ -3,7 +3,7 @@
 /*
  * This file is part of the package netresearch/universal-messenger.
  *
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  * SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
  *
  * For the full copyright and license information, please read the
@@ -41,10 +41,10 @@ use function sprintf;
 /**
  * Class ImportCommand.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de/
  */
 class ImportCommand extends Command implements LoggerAwareInterface
 {

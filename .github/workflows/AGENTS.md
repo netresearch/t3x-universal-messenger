@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: Netresearch DTT GmbH
+SPDX-FileCopyrightText: Lufox Digital GmbH
 SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
 -->
 <!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-08-19 -->
@@ -8,7 +8,7 @@ SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
 
 <!-- AGENTS-GENERATED:START overview -->
 ## Overview
-GitHub Actions CI for the extension. Every workflow here is a **thin caller** of a shared reusable workflow from `netresearch/typo3-ci-workflows` or `netresearch/.github` — pins, runners and step logic are maintained centrally, this repo only supplies the matrix and permissions.
+GitHub Actions CI for the extension. Every workflow here is a **thin caller** of a shared reusable workflow from `lufox-digital/typo3-ci-workflows` or `lufox-digital/.github` — pins, runners and step logic are maintained centrally, this repo only supplies the matrix and permissions.
 <!-- AGENTS-GENERATED:END overview -->
 
 <!-- AGENTS-GENERATED:START filemap -->
@@ -18,7 +18,7 @@ GitHub Actions CI for the extension. Every workflow here is a **thin caller** of
 | `ci.yml` | Test matrix (PHP 8.2–8.6 × TYPO3 ^14.3, functional on SQLite, codecov upload) — **intentional drift**, per-extension |
 | `checks.yml` | Security/quality jobs (CodeQL, betterleaks, zizmor, fuzz, license, scorecard, dependency-review, pr-quality) + `All security checks` gate — byte-identical across t3x repos, drift-enforced |
 | `harness-verify.yml` | Agent-harness consistency check via `Build/Scripts/verify-harness.sh` |
-| `check-template-drift.yml` | Fails when shared template files drift from `netresearch/.github` |
+| `check-template-drift.yml` | Fails when shared template files drift from `lufox-digital/.github` |
 | `auto-merge-deps.yml` | Auto-merge for dependency PRs |
 | `labeler.yml` / `community.yml` | PR labeling; stale/lock/greetings automation |
 | `release.yml` / `republish.yml` | TER release + republish via typo3-ci-workflows reusables |
@@ -39,12 +39,12 @@ GitHub Actions CI for the extension. Every workflow here is a **thin caller** of
   labeler.yml       → path-based label rules
   template.yaml     → org template-sync manifest
 ```
-No local composite actions, no repo-level PR template (the org-level template from `netresearch/.github` applies).
+No local composite actions, no repo-level PR template (the org-level template from `lufox-digital/.github` applies).
 <!-- AGENTS-GENERATED:END structure -->
 
 <!-- AGENTS-GENERATED:START code-style -->
 ## Workflow conventions
-- **Thin callers only**: change shared behavior upstream in `netresearch/typo3-ci-workflows` / `netresearch/.github`, not here
+- **Thin callers only**: change shared behavior upstream in `lufox-digital/typo3-ci-workflows` / `lufox-digital/.github`, not here
 - **Explicit permissions** on every job; top-level `permissions: {}` or `contents: read` — never rely on defaults
 - **Every job added to `checks.yml` MUST also be added to `gate.needs`** — the ruleset requires only `All security checks`, so a job missing from the gate cannot block a merge (see the comment block in `checks.yml`)
 - Local `run:` steps (only the gate and `supersede`) pin third-party actions to full commit SHA
@@ -95,7 +95,7 @@ PR-only jobs (`dependency-review`, `pr-quality`) never materialize on `merge_gro
 
 <!-- AGENTS-GENERATED:START help -->
 ## When stuck
-- Shared reusables: https://github.com/netresearch/typo3-ci-workflows and https://github.com/netresearch/.github
+- Shared reusables: https://github.com/lufox-digital/typo3-ci-workflows and https://github.com/lufox-digital/.github
 - GitHub Actions docs: https://docs.github.com/en/actions
 - Read the comment blocks in `checks.yml` — they document the gate/merge-queue pitfalls
 - Review root AGENTS.md for project-wide conventions

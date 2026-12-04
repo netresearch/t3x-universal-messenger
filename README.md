@@ -1,10 +1,10 @@
 <!--
-SPDX-FileCopyrightText: Netresearch DTT GmbH
+SPDX-FileCopyrightText: Lufox Digital GmbH
 SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
 -->
-[![Latest version](https://img.shields.io/github/v/release/netresearch/universal-messenger?sort=semver)](https://github.com/netresearch/universal-messenger/releases/latest)
-[![License](https://img.shields.io/badge/license-proprietary-red)](https://github.com/netresearch/universal-messenger/blob/main/LICENSE)
-[![CI](https://github.com/netresearch/universal-messenger/actions/workflows/ci.yml/badge.svg)](https://github.com/netresearch/universal-messenger/actions/workflows/ci.yml)
+[![Latest version](https://img.shields.io/github/v/release/lufox-digital/universal-messenger?sort=semver)](https://github.com/lufox-digital/universal-messenger/releases/latest)
+[![License](https://img.shields.io/badge/license-proprietary-red)](https://github.com/lufox-digital/universal-messenger/blob/main/LICENSE)
+[![CI](https://github.com/lufox-digital/universal-messenger/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/universal-messenger/actions/workflows/ci.yml)
 
 # Universal Messenger for TYPO3
 A TYPO3 extension that provides a TYPO3 backend module to send TYPO3 pages as newsletters using the Universal Messenger API.
@@ -77,7 +77,7 @@ backend; it consists of a public key (used as the username) and a secret key (us
 > authentication scheme depends on the Universal Messenger server version. API-key basic authentication
 > requires a Universal Messenger server **7.56.0 or later**. The `umopen`/`cmsbs.open` token is deprecated
 > since UM 7.41 and works only transitionally; older servers use it and require the `2.x` line of this
-> extension (and of the underlying [SDK](https://github.com/netresearch/sdk-api-universal-messenger)).
+> extension (and of the underlying [SDK](https://github.com/lufox-digital/sdk-api-universal-messenger)).
 
 
 ### Extension configuration

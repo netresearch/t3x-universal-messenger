@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: Netresearch DTT GmbH
+// SPDX-FileCopyrightText: Lufox Digital GmbH
 // SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
 
 import { test, expect } from '@playwright/test';

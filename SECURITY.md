@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: Netresearch DTT GmbH
+SPDX-FileCopyrightText: Lufox Digital GmbH
 SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
 -->
 # Security Policy
@@ -16,7 +16,7 @@ SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
 
 ### How to Report
 
-Use [GitHub Security Advisories](https://github.com/netresearch/t3x-universal-messenger/security/advisories/new) to report vulnerabilities privately.
+Use [GitHub Security Advisories](https://github.com/lufox-digital/t3x-universal-messenger/security/advisories/new) to report vulnerabilities privately.
 
 ### What to Include
 

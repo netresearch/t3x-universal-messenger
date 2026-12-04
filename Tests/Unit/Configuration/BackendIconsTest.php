@@ -3,7 +3,7 @@
 /*
  * This file is part of the package netresearch/universal-messenger.
  *
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  * SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
  *
  * For the full copyright and license information, please read the
@@ -42,7 +42,7 @@ final class BackendIconsTest extends UnitTestCase
      * shows it as <img>, where currentColor cannot reach the SVG, so it
      * carries fixed colours. It replaces the [n] logo, as in nr_textdb.
      */
-    private const EXTENSION_SVG_SHA256 = '5fa628be142cfe50298c6c93de6a913684292377e6dd928e106aa5b575ba0220';
+    private const EXTENSION_SVG_SHA256 = '4d8726fc77ce6838b67139db6e95bab1908ca8b3b91f7deccf492c70760eb368';
 
     /**
      * Module.svg is a sprite: the envelope in currentColor with its flap in

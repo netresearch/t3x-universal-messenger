@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: Netresearch DTT GmbH
+SPDX-FileCopyrightText: Lufox Digital GmbH
 SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
 -->
 # Contributing
@@ -18,13 +18,13 @@ Commits follow [Conventional Commits](https://www.conventionalcommits.org/) (`fe
 
 This repository follows the organisation-wide policies of the `netresearch` GitHub organisation:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): who decides whether a change is merged, how disagreements are resolved, and which roles (organisation owner, repository admin, maintainer, contributor) carry which responsibilities.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): the maintenance work planned for the next twelve months and the work that is explicitly excluded.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): which vulnerability, licence and static-analysis findings block a pull request, the remediation deadlines for the others, and how exceptions are recorded and reviewed.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management): where CI and release secrets are stored, who can access them, and when they are rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md): the accounts that hold admin, maintain or write access to this repository and to the organisation.
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md): who decides whether a change is merged, how disagreements are resolved, and which roles (organisation owner, repository admin, maintainer, contributor) carry which responsibilities.
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md): the maintenance work planned for the next twelve months and the work that is explicitly excluded.
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): which vulnerability, licence and static-analysis findings block a pull request, the remediation deadlines for the others, and how exceptions are recorded and reviewed.
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management): where CI and release secrets are stored, who can access them, and when they are rotated.
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md): the accounts that hold admin, maintain or write access to this repository and to the organisation.
 
-Every pull request in this repository runs these dependency and security checks (`.github/workflows/checks.yml`, reusable workflows from `netresearch/.github` and `netresearch/typo3-ci-workflows`):
+Every pull request in this repository runs these dependency and security checks (`.github/workflows/checks.yml`, reusable workflows from `lufox-digital/.github` and `lufox-digital/typo3-ci-workflows`):
 
 - Dependency review of the dependencies a pull request adds or changes.
 - Composer Audit against known vulnerabilities in PHP dependencies.

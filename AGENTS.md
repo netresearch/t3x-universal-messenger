@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: Netresearch DTT GmbH
+SPDX-FileCopyrightText: Lufox Digital GmbH
 SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
 -->
 <!-- FOR AI AGENTS - Human readability is a side effect, not a goal -->

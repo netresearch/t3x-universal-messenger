@@ -1,4 +1,4 @@
-..  SPDX-FileCopyrightText: Netresearch DTT GmbH
+..  SPDX-FileCopyrightText: Lufox Digital GmbH
 ..  SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
 
 ..  include:: /Includes.rst.txt
@@ -79,5 +79,5 @@ Extension version   TYPO3 version
 The 2.x line also carries the ``umopen``/``cmsbs.open`` authentication
 token required by Universal Messenger servers older than 7.56.0. See the
 `SDK compatibility notes
-<https://github.com/netresearch/sdk-api-universal-messenger>`__ for
+<https://github.com/lufox-digital/sdk-api-universal-messenger>`__ for
 details.
