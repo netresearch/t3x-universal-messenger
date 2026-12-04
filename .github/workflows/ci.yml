@@ -26,7 +26,7 @@ concurrency:
 # Per-extension test matrix (intentional-drift). Security/quality jobs are in checks.yml.
 jobs:
   ci:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/ci.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/ci.yml@main
     permissions:
       contents: read
     with:
@@ -46,7 +46,7 @@ jobs:
   # Build/Scripts/runTests.conf's e2e_provision_* hooks, so the same fixtures
   # run locally (./Build/Scripts/runTests.sh -s e2e) and in CI.
   e2e:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/e2e.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/e2e.yml@main
     permissions:
       contents: read
     with:
