@@ -1,4 +1,4 @@
-..  SPDX-FileCopyrightText: Netresearch DTT GmbH
+..  SPDX-FileCopyrightText: Lufox Digital GmbH
 ..  SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
 
 ..  include:: /Includes.rst.txt
@@ -65,7 +65,7 @@ extension key, not the Composer package name).
     server **7.56.0 or later**. The ``umopen``/``cmsbs.open`` token is
     deprecated since UM 7.41 and works only transitionally, older servers
     require the 2.x line of this extension and of the underlying `SDK
-    <https://github.com/netresearch/sdk-api-universal-messenger>`__.
+    <https://github.com/lufox-digital/sdk-api-universal-messenger>`__.
 
 Create the API key in the Universal Messenger backend, under the API key
 management for your account.

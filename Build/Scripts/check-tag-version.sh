@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 # SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
 #
 # Validates that ext_emconf.php version matches any semver tag pointing at HEAD.

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-    SPDX-FileCopyrightText: Netresearch DTT GmbH
+    SPDX-FileCopyrightText: Lufox Digital GmbH
     SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
 -->
 <phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
