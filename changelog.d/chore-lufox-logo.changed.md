@@ -1,0 +1,1 @@
+- The backend module shows the line "Provided by Lufox Digital GmbH" at the end of its main view instead of the Netresearch logo, as the Lufox branding rule for backend modules asks.

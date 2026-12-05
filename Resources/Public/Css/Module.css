@@ -3,18 +3,6 @@
  * SPDX-License-Identifier: LicenseRef-Netresearch-Restricted-Use
  */
 
-.typo3-module-universal-messenger {
-    .brand-logo {
-        text-align: center;
-        padding: 1rem;
-        margin-bottom: 0;
-
-        > img {
-            max-width: 150px;
-        }
-    }
-}
-
 .typo3-module-universal-messenger .preview-container {
     display: flex;
     width: 100%;

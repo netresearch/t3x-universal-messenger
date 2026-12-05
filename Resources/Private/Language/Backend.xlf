@@ -32,6 +32,9 @@
             <trans-unit id="content_element.control_structure.flexform.replacementBodyText.description">
                 <source>The alternative text that is displayed when the control structure is presented within a web page and not as a newsletter.</source>
             </trans-unit>
+            <trans-unit id="module.footer.provided_by">
+                <source>Provided by</source>
+            </trans-unit>
         </body>
     </file>
 </xliff>
