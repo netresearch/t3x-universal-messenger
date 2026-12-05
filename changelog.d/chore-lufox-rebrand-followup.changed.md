@@ -1,1 +1,1 @@
-- The copyright, author and link lines in the file headers of tests and fixtures name Lufox Digital GmbH and `lufox.de`.
+- The copyright, `@author` and `@see` lines in the file headers of tests and test fixtures name Lufox Digital GmbH and `lufox.de`.
