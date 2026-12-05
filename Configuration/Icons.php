@@ -22,7 +22,7 @@ return [
     // glyph follows the backend colour scheme in the module menu and in the
     // About module alike. An SvgIconProvider icon is rendered as <img> by
     // default, where currentColor cannot reach the SVG. The accent is
-    // var(--nr-icon-accent) with the brand teal as fallback; no stylesheet
+    // var(--lx-icon-accent) with the Lufox blue as fallback; no stylesheet
     // sets that property yet.
     'extension-netresearch-universal-messenger' => [
         'provider' => SvgSpriteIconProvider::class,
