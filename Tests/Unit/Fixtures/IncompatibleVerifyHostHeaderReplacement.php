@@ -22,10 +22,10 @@ namespace Netresearch\UniversalMessenger\Tests\Unit\Fixtures;
  * that a future TYPO3 core change or a third-party XCLASS of that internal class makes
  * GeneralUtility::makeInstance() itself throw, not just the delegated method call.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 final readonly class IncompatibleVerifyHostHeaderReplacement
 {

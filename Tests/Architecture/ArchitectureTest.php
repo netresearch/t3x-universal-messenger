@@ -25,10 +25,10 @@ use PHPat\Test\PHPat;
  * and view helpers, but nothing inner may depend back on a controller. The domain
  * layer is the innermost layer and must stay free of infrastructure concerns.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 final class ArchitectureTest
 {

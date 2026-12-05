@@ -34,10 +34,10 @@ use RuntimeException;
  * since that response goes through LocalizationUtility::translate(), which needs
  * a real TYPO3 container this tier deliberately does not provide.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 #[CoversClass(NewsletterPreviewController::class)]
 final class NewsletterPreviewControllerTest extends TestCase

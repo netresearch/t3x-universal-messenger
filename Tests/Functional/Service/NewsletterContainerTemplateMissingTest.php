@@ -37,10 +37,10 @@ use TYPO3Fluid\Fluid\View\Exception\InvalidTemplateResourceException;
  * changes this specific condition to a silent fallback instead of an exception, meaning
  * NewsletterPreviewController's catch would stop being reachable.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 #[CoversNothing]
 final class NewsletterContainerTemplateMissingTest extends FunctionalTestCase

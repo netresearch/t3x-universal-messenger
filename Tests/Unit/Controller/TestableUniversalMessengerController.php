@@ -29,10 +29,10 @@ use TYPO3\CMS\Extbase\Http\ForwardResponse;
  * a unit test does not provide. Capturing the message key keeps the test focused
  * on the controller decision.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 final class TestableUniversalMessengerController extends UniversalMessengerController
 {

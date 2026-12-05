@@ -40,10 +40,10 @@ use TYPO3\TestingFramework\Core\Functional\FunctionalTestCase;
  * `respectSubmittedDataValue="false"` fix is ever removed from a hidden field
  * that must never mirror an unrelated previous submission.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 final class StickyHiddenFieldTest extends FunctionalTestCase
 {

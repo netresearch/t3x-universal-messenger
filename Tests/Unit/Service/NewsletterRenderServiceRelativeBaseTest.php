@@ -39,10 +39,10 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
  * host-less-URI fallback, both now delegating to the shared Utility\UriUtility::
  * resolveAbsoluteUri().
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 #[CoversClass(NewsletterRenderService::class)]
 final class NewsletterRenderServiceRelativeBaseTest extends UnitTestCase

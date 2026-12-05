@@ -25,10 +25,10 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
  * test/live suffix are grouped together and resolved deterministically, instead of
  * silently overwriting each other's title/description depending on API response order.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 #[CoversClass(ChannelDeduplicationService::class)]
 final class ChannelDeduplicationServiceTest extends UnitTestCase

@@ -29,7 +29,7 @@ use TYPO3Fluid\Fluid\Core\Rendering\RenderingContextInterface;
  *
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 #[CoversClass(IsNewsletterTypeNumberViewHelper::class)]
 final class IsNewsletterTypeNumberViewHelperTest extends UnitTestCase

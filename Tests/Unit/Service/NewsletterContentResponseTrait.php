@@ -20,10 +20,10 @@ use TYPO3\CMS\Core\Http\Stream;
 /**
  * NewsletterContentResponseTrait.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 trait NewsletterContentResponseTrait
 {

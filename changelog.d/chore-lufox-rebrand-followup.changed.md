@@ -1,0 +1,1 @@
+- File header comments in tests and fixtures name Lufox Digital GmbH, as the other files of this repository already do.

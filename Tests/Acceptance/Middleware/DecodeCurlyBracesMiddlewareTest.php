@@ -32,10 +32,10 @@ use TYPO3\CMS\Core\Routing\PageArguments;
  * real objects end to end, only the request handler's own response is a
  * stand-in for "the rest of the middleware stack."
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 #[CoversClass(DecodeCurlyBracesMiddleware::class)]
 final class DecodeCurlyBracesMiddlewareTest extends AbstractMiddlewareAcceptanceTestCase

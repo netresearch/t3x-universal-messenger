@@ -34,10 +34,10 @@ use TYPO3Fluid\Fluid\View\Exception\InvalidTemplateResourceException;
  * createReady(): it has no tier-specific dependency, so a second copy (class or builder)
  * would be pure duplication.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 #[CoversClass(NewsletterPreviewController::class)]
 final class NewsletterPreviewControllerTest extends FunctionalTestCase

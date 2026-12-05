@@ -32,10 +32,10 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
  * compromised or attacker-controlled first hop pivot the request to an entirely different,
  * attacker-chosen target, widening the SSRF surface beyond the initial host.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 #[CoversClass(NewsletterRenderService::class)]
 final class NewsletterRenderServiceSelfFetchTest extends UnitTestCase
