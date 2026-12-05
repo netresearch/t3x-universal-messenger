@@ -29,10 +29,10 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
  * Tests that UriUtility resolves a host-less URI (GH-171) against a request's own
  * scheme/host/port, and leaves an already-absolute URI untouched.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 #[CoversClass(UriUtility::class)]
 final class UriUtilityTest extends UnitTestCase

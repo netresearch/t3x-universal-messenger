@@ -31,10 +31,10 @@ use TYPO3\CMS\Extbase\Mvc\RequestInterface;
  * Extbase dispatch cycle (processRequest()), which needs a bootstrapped TYPO3
  * container this Acceptance tier deliberately does not provide.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 final class TestableNewsletterPreviewController extends NewsletterPreviewController
 {

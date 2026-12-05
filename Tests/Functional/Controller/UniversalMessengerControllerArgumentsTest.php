@@ -35,10 +35,10 @@ use TYPO3\TestingFramework\Core\Functional\FunctionalTestCase;
  * This runs against the real container on purpose: a unit test that calls the
  * action directly bypasses exactly the layer examined here.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 final class UniversalMessengerControllerArgumentsTest extends FunctionalTestCase
 {

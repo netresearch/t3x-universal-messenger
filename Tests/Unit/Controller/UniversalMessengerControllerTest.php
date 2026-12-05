@@ -79,10 +79,10 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
  * which both proves what was built and exercises the exception-handling
  * catch block without ever reaching that line.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 #[CoversClass(UniversalMessengerController::class)]
 final class UniversalMessengerControllerTest extends UnitTestCase

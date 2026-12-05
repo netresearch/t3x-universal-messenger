@@ -19,10 +19,10 @@ use TYPO3\CMS\Core\Http\ServerRequest;
 /**
  * TrustedServerRequestTrait.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 trait TrustedServerRequestTrait
 {

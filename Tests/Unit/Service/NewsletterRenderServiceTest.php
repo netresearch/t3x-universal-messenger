@@ -28,10 +28,10 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
  * UniversalMessengerController::indexAction() uses to decide whether to embed the preview
  * iframe or show a flash message instead.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 #[CoversClass(NewsletterRenderService::class)]
 final class NewsletterRenderServiceTest extends UnitTestCase

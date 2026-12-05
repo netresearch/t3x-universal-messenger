@@ -37,10 +37,10 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
  * date on every scheduled/CLI run; a genuinely new channel must still get
  * one assigned.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 #[CoversClass(ImportCommand::class)]
 final class ImportCommandTest extends UnitTestCase

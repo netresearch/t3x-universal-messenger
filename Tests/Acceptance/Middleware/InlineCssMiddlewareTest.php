@@ -32,10 +32,10 @@ use TYPO3\CMS\Core\Routing\PageArguments;
  * collaborator (it reads TypoScript, unavailable without a full TSFE), so
  * it is the only stub.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 #[CoversClass(InlineCssMiddleware::class)]
 final class InlineCssMiddlewareTest extends AbstractMiddlewareAcceptanceTestCase

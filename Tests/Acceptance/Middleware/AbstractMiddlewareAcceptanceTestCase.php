@@ -30,10 +30,10 @@ use TYPO3\CMS\Core\Routing\PageArguments;
  * same "newsletter preview page type" routing gate, so their tests need the
  * identical fixtures.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 abstract class AbstractMiddlewareAcceptanceTestCase extends TestCase
 {

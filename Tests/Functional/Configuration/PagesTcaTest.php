@@ -21,10 +21,10 @@ use TYPO3\TestingFramework\Core\Functional\FunctionalTestCase;
  * Verifies that the extension's TCA overrides for the "pages" table are applied
  * once the extension is loaded in a real TYPO3 instance.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 final class PagesTcaTest extends FunctionalTestCase
 {

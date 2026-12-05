@@ -22,10 +22,10 @@ use Netresearch\UniversalMessenger\Command\ImportCommand;
  * parent's private properties (via reflection) without bootstrap()
  * immediately overwriting them.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 final class TestableImportCommand extends ImportCommand
 {

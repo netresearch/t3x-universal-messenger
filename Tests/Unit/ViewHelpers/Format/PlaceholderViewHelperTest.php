@@ -23,10 +23,10 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
 /**
  * Tests that the placeholder view helper wraps a value in curly braces.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license LicenseRef-Netresearch-Restricted-Use
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de
  */
 #[CoversClass(PlaceholderViewHelper::class)]
 final class PlaceholderViewHelperTest extends UnitTestCase
