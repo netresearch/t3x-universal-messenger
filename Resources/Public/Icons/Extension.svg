@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
     <title>Universal Messenger - Lufox Digital GmbH</title>
-    <path fill="#2F99A4" d="M8 0h48a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8Z"/>
+    <path fill="#2563EB" d="M8 0h48a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8Z"/>
     <path fill="#FFFFFF" fill-rule="evenodd" d="M16 20h30a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4V24a4 4 0 0 1 4-4ZM16 24v20h30V24Z"/>
     <path fill="#FFFFFF" d="M19.15 26.36 31 34.65l11.85-8.29a2 2 0 0 1 2.3 3.28L32.15 38.74a2 2 0 0 1-2.3 0L16.85 29.64a2 2 0 0 1 2.3-3.28Z"/>
-    <circle cx="51" cy="13" r="5" fill="#FF4D00"/>
+    <circle cx="51" cy="13" r="5" fill="#000000"/>
 </svg>

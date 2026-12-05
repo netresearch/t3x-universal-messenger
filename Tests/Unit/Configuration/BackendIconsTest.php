@@ -34,22 +34,22 @@ use function is_array;
 #[CoversNothing]
 final class BackendIconsTest extends UnitTestCase
 {
-    private const ICON_ACCENT = 'var(--nr-icon-accent, #2F99A4)';
+    private const ICON_ACCENT = 'var(--lx-icon-accent, #2563EB)';
 
     /**
-     * Extension.svg is the extension tile: a rounded #2F99A4 tile, the
-     * envelope in white and one #FF4D00 accent dot. The Extension Manager
+     * Extension.svg is the extension tile: a rounded #2563EB tile, the
+     * envelope in white and one #000000 accent dot. The Extension Manager
      * shows it as <img>, where currentColor cannot reach the SVG, so it
      * carries fixed colours. It replaces the [n] logo, as in nr_textdb.
      */
-    private const EXTENSION_SVG_SHA256 = '4d8726fc77ce6838b67139db6e95bab1908ca8b3b91f7deccf492c70760eb368';
+    private const EXTENSION_SVG_SHA256 = '7343e75c4f15d7baebf749bee07ce2564cd9dbbe7c0fac128f18e7a404a80d45';
 
     /**
      * Module.svg is a sprite: the envelope in currentColor with its flap in
      * the shared accent, inside <symbol>, so core's <svg><use> markup draws
      * it in both colour schemes, in the module menu and in the About module.
      */
-    private const MODULE_SVG_SHA256 = '2ace82582e8909e75f22d396023338785dda29038713f72c9afda821eb59081d';
+    private const MODULE_SVG_SHA256 = '868c5f3c5311b7fff48fce69085265adca74a084c3e1d062c1c9c745518bfca4';
 
     private const MODULE_ICON = 'extension-netresearch-universal-messenger';
 
@@ -60,7 +60,7 @@ final class BackendIconsTest extends UnitTestCase
      * stay at full opacity: at 16 px in the record list a faded outer arc
      * was hard to see.
      */
-    private const RECORD_SVG_SHA256 = '3ec463118bd28f4ddb77e2a24209a7a804b4443d87326650a62c3b67f66ea802';
+    private const RECORD_SVG_SHA256 = 'e4cad8839dba4e0fa9b21a27b8bb1cfa0b278f04b7bbeac85be3f6835614900b';
 
     private const RECORD_TABLE = 'tx_universalmessenger_domain_model_newsletterchannel';
 
@@ -116,7 +116,7 @@ final class BackendIconsTest extends UnitTestCase
         $file = self::ICON_DIR . 'Extension.svg';
         $svg  = $this->load($file);
 
-        self::assertSame(['#2F99A4', '#FFFFFF', '#FFFFFF'], $this->pathFills($svg));
+        self::assertSame(['#2563EB', '#FFFFFF', '#FFFFFF'], $this->pathFills($svg));
         self::assertSame(0, $svg->getElementsByTagName('style')->length);
         self::assertSame(self::EXTENSION_SVG_SHA256, hash_file('sha256', $file));
     }

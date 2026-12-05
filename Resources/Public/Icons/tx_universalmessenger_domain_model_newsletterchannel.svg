@@ -2,7 +2,7 @@
     <symbol id="tx_universalmessenger_domain_model_newsletterchannel" viewBox="0 0 64 64">
         <path fill="currentColor" d="M12 30a22 22 0 0 1 22 22h-6a16 16 0 0 0-16-16Z"/>
         <path fill="currentColor" d="M12 12a40 40 0 0 1 40 40h-6a34 34 0 0 0-34-34Z"/>
-        <path fill="var(--nr-icon-accent, #2F99A4)" d="M18 40a6 6 0 1 0 0 12 6 6 0 1 0 0-12Z"/>
+        <path fill="var(--lx-icon-accent, #2563EB)" d="M18 40a6 6 0 1 0 0 12 6 6 0 1 0 0-12Z"/>
     </symbol>
     <use href="#tx_universalmessenger_domain_model_newsletterchannel"/>
 </svg>
