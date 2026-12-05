@@ -1,1 +1,1 @@
-- File header comments in tests and fixtures name Lufox Digital GmbH, as the other files of this repository already do.
+- The copyright, author and link lines in the file headers of tests and fixtures name Lufox Digital GmbH and `lufox.de`.
